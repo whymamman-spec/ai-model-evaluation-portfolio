@@ -1,0 +1,18 @@
+# Windows and operating system files
+Thumbs.db
+.DS_Store
+desktop.ini
+
+# Environment and secret files
+.env
+.env.*
+!.env.example
+
+# Temporary Office files
+~$*.docx
+~$*.xlsx
+~$*.pptx
+
+# Temporary files
+*.tmp
+*.bak
