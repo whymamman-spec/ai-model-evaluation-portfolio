@@ -131,9 +131,9 @@ The project does not claim to represent paid professional evaluation work or an 
 
 ## 9. Project Status
 
-**Status:** In development.
+**Status:** Completed and merged into the main branch.
 
-This project will be updated as evaluation cases, reports, and supporting evidence are completed.
+The simulated evaluation case, evaluation rubric application, scoring analysis, and supporting documentation have been completed and integrated into the portfolio. The project demonstrates a structured approach to assessing general AI responses using the shared evaluation framework.
 
 ## 10. Portfolio Repository
 
