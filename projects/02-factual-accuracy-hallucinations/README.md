@@ -92,6 +92,6 @@ Scientific claims will be assessed against documented sources. Unsupported claim
 
 ## 9. Project Status
 
-**Current status:** Evaluation artifacts prepared, including the simulated test case, claim verification matrix, scientific source register, error and hallucination log, and formal evaluation report. Final quality assurance and integration into the main branch are pending.
+**Current status:** Completed and merged into the main branch. The simulated test case, claim verification matrix, scientific source register, error and hallucination log, and formal evaluation report have been prepared, reviewed, and integrated into the portfolio.
 
 Part of the [AI Model Evaluation Portfolio](../../README.md).
