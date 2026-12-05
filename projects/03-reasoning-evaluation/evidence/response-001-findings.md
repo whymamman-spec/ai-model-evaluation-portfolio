@@ -2,16 +2,16 @@
 
 ## 1. Document Information
 
-| Field                | Details                                                                     |
-| -------------------- | --------------------------------------------------------------------------- |
-| Project              | Project 03 — Reasoning Evaluation                                           |
-| Response ID          | SIM-RESP-001                                                                |
-| Test Case            | TC-001 — Retail Sales Analysis                                              |
-| Response File        | `../model-responses/simulated-response-001.md`                              |
-| Verification Matrix  | `reasoning-verification-matrix.md`                                          |
-| Calculation Evidence | `calculation-verification.md`                                               |
-| Evaluation Status    | Findings documented; formal scoring completed; pending final quality review |
-| Response Type        | Simulated AI response                                                       |
+| Field                | Details                                                                             |
+| -------------------- | ----------------------------------------------------------------------------------- |
+| Project              | Project 03 — Reasoning Evaluation                                                   |
+| Response ID          | SIM-RESP-001                                                                        |
+| Test Case            | TC-001 — Retail Sales Analysis                                                      |
+| Response File        | `../model-responses/simulated-response-001.md`                                      |
+| Verification Matrix  | `reasoning-verification-matrix.md`                                                  |
+| Calculation Evidence | `calculation-verification.md`                                                       |
+| Evaluation Status    | Findings documented, formally scored, reviewed, and integrated into the main branch |
+| Response Type        | Simulated AI response                                                               |
 
 > **Important:** The response being evaluated is fictional and was deliberately authored for evaluator training. These findings do not represent the performance of a real commercial AI model.
 
@@ -535,7 +535,7 @@ The findings should be interpreted within the scope of the test case and the evi
 
 ## 8. Review Status
 
-**Status:** Detailed findings documented; formal evaluation report prepared; pending final quality review.
+**Status:** Detailed findings documented, formally scored, reviewed, and integrated into the completed Project 03 deliverables.
 
 **Completed work:**
 
@@ -546,4 +546,4 @@ The findings should be interpreted within the scope of the test case and the evi
 - Finding severity and scoring implications reviewed.
 - Formal evaluation report prepared using the shared evaluation framework.
 
-**Next step:** Complete final consistency checks across the test case, simulated response, calculation verification, reasoning matrix, findings register, and formal evaluation report.
+**Final status:** Findings and scoring implications have been cross-checked against the test case, simulated response, calculation verification, reasoning matrix, and formal evaluation report. The completed findings register has been integrated into the main branch.

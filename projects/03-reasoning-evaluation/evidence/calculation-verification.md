@@ -10,7 +10,7 @@ All calculations use the fictional business data supplied in the original test c
 
 **Source test case:** `../test-cases/TC-001-retail-sales-analysis.md`
 
-**Verification status:** Independently calculated; pending final review.
+**Verification status:** Independent calculations completed, cross-checked, and reviewed.
 
 ---
 
@@ -495,4 +495,4 @@ When assessing the simulated AI response:
 6. Do not penalise a model for acknowledging genuine limitations in the dataset.
 7. Do not treat a plausible hypothesis as an established fact.
 
-**Verification status:** Independently calculated; ready for review before model-response evaluation.
+**Final review status:** This calculation reference has been reviewed and integrated into the completed Project 03 deliverables in the main branch.

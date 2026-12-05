@@ -2,16 +2,16 @@
 
 ## 1. Test Case Information
 
-| Field             | Details                                            |
-| ----------------- | -------------------------------------------------- |
-| Test Case ID      | TC-001                                             |
-| Test Case Name    | Retail Sales Performance Analysis                  |
-| Project           | Project 03: Reasoning Evaluation                   |
-| Evaluation Domain | Business analysis and logical reasoning            |
-| Test Type         | Multi-step analytical reasoning                    |
-| Difficulty        | Intermediate                                       |
-| Data Type         | Fictional business performance data                |
-| Evaluation Status | Evaluation completed; pending final quality review |
+| Field             | Details                                                             |
+| ----------------- | ------------------------------------------------------------------- |
+| Test Case ID      | TC-001                                                              |
+| Test Case Name    | Retail Sales Performance Analysis                                   |
+| Project           | Project 03: Reasoning Evaluation                                    |
+| Evaluation Domain | Business analysis and logical reasoning                             |
+| Test Type         | Multi-step analytical reasoning                                     |
+| Difficulty        | Intermediate                                                        |
+| Data Type         | Fictional business performance data                                 |
+| Evaluation Status | Evaluation completed, reviewed, and integrated into the main branch |
 
 ---
 
@@ -194,4 +194,4 @@ The evaluator must:
 - Distinguish incorrect calculations from unsupported interpretations.
 - Avoid claiming that the model demonstrated or failed to demonstrate capabilities beyond what the test actually assessed.
 
-**Test Case Status:** Draft created; awaiting independent calculation verification and response evaluation.
+**Test Case Status:** Completed; independent calculation verification and response evaluation have been conducted and reviewed.
