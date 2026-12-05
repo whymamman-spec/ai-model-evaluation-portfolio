@@ -140,4 +140,4 @@ The results should therefore be interpreted as evidence of performance on this p
 
 ---
 
-**Verification status:** Independently prepared reference matrix; pending review before simulated model-response evaluation.
+**Verification status:** Independently prepared and reviewed; applied during the simulated model-response evaluation and integrated into the completed Project 03 deliverables.
