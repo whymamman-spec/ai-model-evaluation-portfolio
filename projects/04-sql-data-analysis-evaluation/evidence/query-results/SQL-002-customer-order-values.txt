@@ -1,0 +1,10 @@
+customer_id  customer_name   total_order_value
+-----------  --------------  -----------------
+          4  Samuel Adeyemi           780000.0
+          1  Amina Yusuf              727000.0
+          3  Fatima Bello             705500.0
+          2  David Okafor             698500.0
+          6  Peter Eze                255000.0
+          7  Grace Danladi             42500.0
+          5  Maryam Ibrahim            34000.0
+          8  John Musa                       0
