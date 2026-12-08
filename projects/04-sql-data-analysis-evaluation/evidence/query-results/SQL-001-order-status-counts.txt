@@ -1,0 +1,7 @@
+  status    total_orders
+----------  ------------
+Delivered              5
+Shipped                2
+Cancelled              1
+Pending                1
+Processing             1

@@ -1,0 +1,10 @@
+customer_id  customer_name   email_status  total_orders
+-----------  --------------  ------------  ------------
+          1  Amina Yusuf     Available                2
+          2  David Okafor    Available                2
+          3  Fatima Bello    Available                2
+          4  Samuel Adeyemi  Available                1
+          5  Maryam Ibrahim  Missing                  1
+          6  Peter Eze       Available                1
+          7  Grace Danladi   Available                1
+          8  John Musa       Available                0
