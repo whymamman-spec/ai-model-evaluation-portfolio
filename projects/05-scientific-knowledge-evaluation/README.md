@@ -130,8 +130,8 @@ Technical conclusions will be checked against appropriate authoritative referenc
 
 ## 10. Project Status
 
-**Status:** In Development
+**Status:** Completed
 
-**Current Stage:** Project definition and test case development.
+**Current Stage:** Completed.
 
-The project will be marked Completed only after test case preparation, evidence verification, model testing, evaluation reporting and final quality assurance have been completed.
+Project completion criteria have been met: test case preparation, evidence verification, model testing, evaluation reporting and final cross-document quality assurance are complete.
