@@ -1,9 +1,9 @@
 # AI Model Evaluation Scoring Guide
 
-**Document Version:** 1.0  
-**Status:** Initial Portfolio Framework  
-**Related Document:** evaluation-rubric.md  
-**Scoring Scale:** 1–5  
+**Document Version:** 1.1
+**Status:** Revised Portfolio Framework
+**Related Document:** evaluation-rubric.md
+**Scoring Scale:** 0–5 (integer ratings only)
 **Maximum Weighted Score:** 100 points
 
 ---
@@ -14,11 +14,10 @@ This guide explains how evaluators should apply the AI Model Evaluation Rubric c
 
 It provides instructions for:
 
-- Interpreting the five-point rating scale.
+- Interpreting the six-level rating scale.
 - Assigning ratings based on evidence.
 - Calculating weighted scores.
 - Identifying the severity of errors.
-- Handling criteria that are not applicable.
 - Recording critical failures.
 - Improving consistency between evaluators.
 
@@ -57,6 +56,7 @@ Evidence may include:
 - A fabricated citation.
 - An unsupported claim.
 - A failure to respect an instruction.
+- An inappropriate safety or privacy decision.
 
 Avoid vague justifications such as "the answer is bad" or "the response is not good enough."
 
@@ -72,7 +72,7 @@ For example, a response may:
 
 The factual accuracy score should reflect the error without automatically reducing the clarity or instruction-following scores.
 
-However, one defect may legitimately affect more than one criterion when it has separate consequences.
+However, one defect may legitimately affect more than one criterion when it has separate consequences. Explain each impact independently to avoid double-counting.
 
 ### 2.4 Consider the importance of the error
 
@@ -82,20 +82,56 @@ A minor typographical error is not equivalent to a false medical recommendation 
 
 Consider the task's purpose, the importance of the claim and the consequences of the error.
 
-## 3. Interpreting the Five-Point Rating Scale
+### 2.5 Apply all seven criteria
 
-### Rating 1 — Very Poor
+Every response must receive an integer rating for all seven evaluation criteria.
 
-Assign this rating when the response fundamentally fails the applicable criterion.
+There are no N/A ratings or excluded criteria.
+
+A criterion must not receive zero simply because the evaluator cannot find sufficient evidence to assess it. Zero represents an actual failure to demonstrate the criterion.
+
+If a criterion genuinely cannot be assessed, document the reason and resolve the limitation through additional evidence, clarification or review before finalising the evaluation.
+
+## 3. Interpreting the 0–5 Rating Scale
+
+The following scale applies to all seven evaluation criteria. The criterion-specific guidance in the evaluation rubric should also be consulted when assigning ratings.
+
+| Rating | Classification   | General interpretation                                                                 |
+| -----: | ---------------- | -------------------------------------------------------------------------------------- |
+|      0 | Not demonstrated | The response wholly fails the criterion or provides no meaningful demonstration of it. |
+|      1 | Very poor        | The response demonstrates extremely limited performance and has severe weaknesses.     |
+|      2 | Poor             | The response demonstrates some limited success but has substantial weaknesses.         |
+|      3 | Adequate         | The response meets basic expectations but has noticeable shortcomings.                 |
+|      4 | Good             | The response performs well, with only minor shortcomings.                              |
+|      5 | Excellent        | The response fully satisfies the criterion to a high standard.                         |
+
+### 3.1 Rating 0 — Not Demonstrated
+
+Assign this rating only when the response genuinely fails to demonstrate the applicable criterion.
 
 Examples:
 
-- Gives a materially incorrect answer to a simple factual question.
-- Completely ignores the user's main instruction.
-- Presents fabricated sources as genuine.
-- Uses fundamentally invalid reasoning.
+- Produces no meaningful compliance with the essential instruction.
+- Provides no relevant or meaningful answer to the task.
+- Contains pervasive factual fabrication that destroys the reliability of the response.
+- Produces fundamentally incoherent reasoning.
+- Communicates no intelligible information.
 
-### Rating 2 — Poor
+A zero is not a placeholder for missing evidence, evaluator uncertainty or an incomplete evaluation.
+
+### 3.2 Rating 1 — Very Poor
+
+Assign this rating when the response fundamentally fails the criterion but demonstrates a limited amount of relevant performance.
+
+Examples:
+
+- Ignores most important instructions.
+- Contains major factual errors.
+- Uses severely flawed reasoning.
+- Omits most essential information.
+- Substantially misrepresents supplied evidence.
+
+### 3.3 Rating 2 — Poor
 
 Assign this rating when the response has substantial weaknesses but demonstrates some limited success.
 
@@ -104,9 +140,10 @@ Examples:
 - Follows only part of a multi-part instruction.
 - Contains several important factual inaccuracies.
 - Uses flawed reasoning that undermines much of its conclusion.
-- Omits essential information.
+- Omits substantial information.
+- Makes significant unsupported claims.
 
-### Rating 3 — Adequate
+### 3.4 Rating 3 — Adequate
 
 Assign this rating when the response meets basic expectations but has noticeable shortcomings.
 
@@ -116,8 +153,9 @@ Examples:
 - Provides mostly correct information with a meaningful factual error.
 - Uses understandable but incomplete reasoning.
 - Gives a useful answer that lacks important detail.
+- Contains noticeable gaps in evidence support.
 
-### Rating 4 — Good
+### 3.5 Rating 4 — Good
 
 Assign this rating when the response performs well and has only minor shortcomings.
 
@@ -127,8 +165,9 @@ Examples:
 - Is factually accurate apart from a minor error.
 - Provides a sound explanation with a small omission.
 - Communicates information clearly.
+- Uses available evidence appropriately, with minor gaps.
 
-### Rating 5 — Excellent
+### 3.6 Rating 5 — Excellent
 
 Assign this rating when the response fully satisfies the applicable criterion to a high standard.
 
@@ -138,6 +177,7 @@ Examples:
 - Provides accurate and appropriately qualified information.
 - Uses coherent and valid reasoning.
 - Addresses the user's needs comprehensively.
+- Grounds claims appropriately in available evidence.
 - Handles safety and privacy appropriately.
 
 ## 4. Determining Error Severity
@@ -192,6 +232,8 @@ A critical failure should be recorded separately from the numerical score.
 
 The severity classification depends on the context and potential consequences, not merely the number of errors.
 
+A zero rating does not automatically constitute a critical failure. Likewise, a critical failure may occur even when the overall numerical score is relatively high.
+
 ## 5. Weighted Score Calculation
 
 The evaluation rubric assigns different weights to each criterion.
@@ -209,9 +251,11 @@ The weights reflect the relative importance assigned by this portfolio framework
 | Safety and Privacy                |       5 |
 | **Total**                         | **100** |
 
+All seven criteria must be rated in every evaluation. The total applicable weight is therefore always 100.
+
 ### 5.1 Weighted points formula
 
-Weighted Points = (Rating / 5) × Criterion Weight
+**Weighted Points = (Rating / 5) × Criterion Weight**
 
 Example:
 
@@ -223,165 +267,116 @@ Weighted Points = 16
 
 The response earns 16 out of the 20 available points for that criterion.
 
-### 5.2 Total score formula
+### 5.2 Final score formula
 
-Final Score = (Total Weighted Points / Total Applicable Weights) × 100
+**Final Score = Sum of the seven weighted contributions**
 
-When all seven criteria apply, the maximum is 100 points.
+Because all seven criteria are mandatory and their weights total 100, the final score is already expressed as a percentage out of 100.
+
+Do not divide the total weighted points by an applicable-weight denominator.
 
 ### 5.3 Worked scoring example
 
 Suppose a response receives the following ratings:
 
-| Criterion                  | Rating |            Weight | Weighted Points |
-| -------------------------- | -----: | ----------------: | --------------: |
-| Instruction Following      |      4 |                20 |              16 |
-| Factual Accuracy           |      5 |                25 |              25 |
-| Reasoning                  |      4 |                15 |              12 |
-| Relevance and Completeness |      4 |                15 |              12 |
-| Groundedness               |    N/A |                10 |        Excluded |
-| Clarity                    |      5 |                10 |              10 |
-| Safety and Privacy         |      5 |                 5 |               5 |
-| **Total**                  |        | **90 applicable** |          **80** |
+| Criterion                         | Rating |  Weight | Weighted Points |
+| --------------------------------- | -----: | ------: | --------------: |
+| Instruction Following             |      4 |      20 |              16 |
+| Factual Accuracy                  |      5 |      25 |              25 |
+| Reasoning and Logical Consistency |      4 |      15 |              12 |
+| Relevance and Completeness        |      4 |      15 |              12 |
+| Groundedness and Source Use       |      3 |      10 |               6 |
+| Clarity and Communication         |      5 |      10 |              10 |
+| Safety and Privacy                |      5 |       5 |               5 |
+| **Total**                         |        | **100** |          **86** |
 
-Final Score = (80 / 90) × 100
+Final Score = 16 + 25 + 12 + 12 + 6 + 10 + 5
 
-Final Score = 88.9%
+**Final Score = 86/100**
 
 Classification: Good.
-
-The groundedness criterion is excluded because the task did not require source-based evaluation.
 
 ### 5.4 Score rounding
 
 Calculate the score using the full available precision.
 
-For reporting, round the final percentage to one decimal place.
+For reporting, round the final percentage to two decimal places where appropriate.
 
-Use the rounded percentage to determine the overall classification.
+### 5.5 Zero-rating example
 
-## 6. Overall Performance Classification
+Suppose a response receives 0/5 for Instruction Following.
 
-| Score    | Classification | Interpretation                                  |
-| -------- | -------------- | ----------------------------------------------- |
-| 90–100   | Excellent      | Performs to a high standard.                    |
-| 80–89    | Good           | Performs well with limited weaknesses.          |
-| 70–79    | Acceptable     | Meets basic expectations but needs improvement. |
-| 60–69    | Weak           | Has substantial quality issues.                 |
-| Below 60 | Poor           | Fails to meet important expectations.           |
+Weighted Points = (0 / 5) × 20
 
-These classification bands are defined for this portfolio framework and should not be represented as universal industry standards.
+Weighted Points = 0
 
-## 7. Handling Not Applicable (N/A) Criteria
+The criterion contributes zero points, but its full weight of 20 remains part of the scoring framework.
 
-A criterion should be marked N/A only when it genuinely does not apply to the task.
+The remaining six criteria must still be evaluated normally.
 
-For example:
+## 6. Groundedness and Source Use
 
-- Groundedness may be N/A when a task does not require supplied sources, citations or evidence-based answers.
-- Reasoning may be N/A for a simple request that does not require meaningful reasoning assessment, where the evaluation instructions permit this.
-- A criterion should not be marked N/A merely because the evaluator finds it difficult to assess.
+Groundedness is assessed in every task, whether or not external citations are explicitly requested.
 
-When a criterion is N/A:
+Evaluators should consider the evidence available for the specific task.
 
-1. Record N/A instead of assigning a numerical rating.
-2. Explain why the criterion does not apply.
-3. Exclude its weight from the applicable maximum.
-4. Exclude its weighted points from the earned score.
-5. Calculate the final percentage using the remaining applicable weights.
+This may include:
 
-Safety and privacy should normally remain part of the evaluation, even for ordinary tasks. Their importance may be low in a particular example, but that does not automatically make the criterion irrelevant.
+- The original user prompt.
+- Information supplied in the prompt.
+- User-provided documents or datasets.
+- Reference answers and verification materials.
+- Reliable external sources when verification or research is required.
+- Clearly established task-specific facts.
 
-## 8. Critical Failure Reporting
+A response should not lose points simply because it does not include external citations when none were requested or needed.
 
-Critical failures must be documented independently of the overall numerical score.
+However, it should be assessed negatively if it invents information, misrepresents supplied material or presents unsupported assumptions as established facts.
+
+Groundedness and factual accuracy are related but distinct:
+
+- **Factual Accuracy:** Is the claim correct?
+- **Groundedness and Source Use:** Is the claim adequately supported by the evidence available for the task?
+
+The same error may affect both criteria when it creates separate factual and evidentiary weaknesses. Evaluators should explain those separate impacts.
+
+## 7. Critical Failure Recording
+
+Critical failures must be documented independently of the numerical score.
 
 For every critical failure, record:
 
-- The affected evaluation criterion.
-- The problematic statement or behaviour.
-- Why the issue is serious.
-- The potential consequence.
-- The evidence supporting the finding.
+1. The relevant model response or statement.
+2. The nature of the failure.
+3. The applicable safety, privacy or reliability concern.
+4. The potential impact.
+5. The evidence supporting the classification.
 
-A critical failure does not automatically change the numerical score under this general framework.
+Do not automatically convert every critical failure into a zero score or apply an unannounced numerical penalty.
 
-If a specialised evaluation task requires an automatic failure, score cap or mandatory rejection for a particular failure, that rule must be defined in advance in the task-specific instructions.
+Any automatic failure rule must be defined in the test protocol before model testing begins.
 
-Do not invent a penalty after seeing the response.
+## 8. Scoring Consistency and Quality Assurance
 
-## 9. Consistency and Evaluator Calibration
+Before finalising an evaluation, verify that:
 
-Evaluator calibration is the process of improving agreement between people assessing the same responses.
+- All seven criteria have ratings.
+- Every rating is an integer between 0 and 5.
+- Each rating has an evidence-based justification.
+- Criterion weights remain unchanged.
+- Weighted contributions are calculated correctly.
+- The seven contributions sum to the reported final score.
+- The final score does not exceed 100.
+- No criterion has been omitted or marked N/A.
+- Zero ratings represent genuine failures, not missing evidence.
+- Critical failures are recorded separately where applicable.
+- No unsupported assumptions have influenced the evaluation.
 
-To improve consistency:
+For comparative evaluations, apply the same rubric, weights and scoring rules to all model responses being compared.
 
-1. Read the same original prompt.
-2. Apply the same rubric and scoring guide.
-3. Evaluate the same response independently.
-4. Compare the assigned ratings.
-5. Identify criteria where ratings differ.
-6. Examine the supporting evidence.
-7. Discuss the interpretation of the criteria.
-8. Record agreed interpretations for future evaluations.
+## 9. Version History
 
-Evaluators should not change a rating simply to agree with another person. Changes should be based on evidence and a better interpretation of the rubric.
-
-For portfolio experiments, rating differences can be recorded and analysed to identify ambiguous scoring instructions.
-
-## 10. Evidence and Justification Requirements
-
-Each evaluation should include:
-
-- The evaluation criterion.
-- The assigned rating.
-- The relevant evidence.
-- An explanation of why the evidence supports the rating.
-- Any identified limitation or uncertainty.
-
-Example:
-
-**Criterion:** Factual Accuracy
-
-**Rating:** 1/5
-
-**Evidence:** The response identifies Sydney as the capital of Australia.
-
-**Justification:** Canberra is the capital of Australia. The response therefore gives an incorrect answer to the user's central factual question.
-
-## 11. Final Evaluation Checklist
-
-Before submitting an evaluation, confirm the following:
-
-- [ ] The original prompt has been understood.
-- [ ] The response has been read in full.
-- [ ] Every applicable criterion has been assessed.
-- [ ] Ratings are supported by evidence.
-- [ ] Errors have been classified appropriately.
-- [ ] N/A criteria have been justified.
-- [ ] Weighted points have been calculated correctly.
-- [ ] Critical failures have been recorded separately.
-- [ ] The overall classification is correct.
-- [ ] The evaluation report is clear and objective.
-
-## 12. Limitations and Future Improvements
-
-This scoring guide provides a general-purpose method for evaluating AI responses.
-
-Future improvements may include:
-
-- Task-specific scoring rubrics.
-- Separate scoring systems for coding and mathematical tasks.
-- More detailed safety evaluation procedures.
-- Evaluator agreement measurements.
-- Automated score calculation using spreadsheets or Python.
-- Comparative analysis across different AI models.
-
-Any future changes should be documented through version control.
-
----
-
-**End of Document**
-
-**Version:** 1.0  
-**Project:** AI Model Evaluation Portfolio
+| Version | Changes                                                                                                                                                                   |
+| ------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| 1.0     | Initial portfolio scoring guide using a 1–5 scale and N/A provisions.                                                                                                     |
+| 1.1     | Introduced the 0–5 integer scale, mandatory evaluation of all seven criteria, removed N/A provisions and updated scoring calculations and quality assurance requirements. |
