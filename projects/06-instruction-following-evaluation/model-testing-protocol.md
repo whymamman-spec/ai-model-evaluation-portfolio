@@ -96,39 +96,51 @@ The original response must be preserved before any analysis, annotation or evalu
 
 ## 7. Response File Naming Convention
 
-Use the following naming structure:
+Use a stable filename based on the test case and provider:
 
-`TC-XXX-provider-model-response.md`
+`TC-XXX-provider-response.md`
 
 Examples:
 
-- `TC-001-openai-gpt-6-response.md`
-- `TC-002-google-gemini-auto-response.md`
-- `TC-003-anthropic-claude-sonnet-response.md`
+- `TC-001-openai-response.md`
+- `TC-002-google-response.md`
+- `TC-003-anthropic-response.md`
 
-The actual displayed model or platform configuration must determine the filename.
+Use lowercase provider identifiers: `openai`, `google` and `anthropic`.
 
-Where model names are lengthy, a clear and consistent abbreviation may be used, provided the complete displayed name is preserved in the response metadata.
+Do not put a changing or lengthy model name in the filename. Record
+the complete model name or platform configuration exactly as displayed
+inside the response file's metadata.
+
+This convention keeps filenames predictable while preserving the
+full model identity as part of the evidence.
 
 ## 8. Metadata Requirements
 
-Each collected response must include:
+Each response file must record the following information:
 
-- Test Case ID.
-- Provider.
-- Platform.
-- Displayed model or configuration.
-- Testing date.
-- Response timestamp (WAT, UTC+1).
-- Available settings.
-- Session description or identifier.
-- Original prompt.
-- Original model response.
+| Field | Required information |
+|---|---|
+| Test Case ID | TC-001, TC-002 or TC-003 |
+| Provider | OpenAI, Google or Anthropic |
+| Platform | ChatGPT, Gemini or Claude |
+| Displayed model/configuration | Exact wording displayed by the platform |
+| Model identity disclosure | Disclosed, not disclosed or unavailable |
+| Testing date | Local date of collection |
+| Response timestamp | Local time, WAT (UTC+1) |
+| Available settings | Settings visible or selectable during testing |
+| Session description | Brief description; do not expose private account data |
+| Prompt integrity | Confirmation that the approved prompt was submitted unchanged |
+| Response status | Complete, incomplete or platform error |
 
-Unavailable metadata must be identified as undisclosed or unavailable, as appropriate.
+Record unavailable information as `Not disclosed` or `Unavailable`,
+as appropriate. Do not guess or invent metadata.
 
-Do not invent missing information.
+The original prompt and complete original model response must also
+be preserved in the same response file, using the response template.
 
+Do not include passwords, private account identifiers, personal
+conversation content or other unnecessary sensitive information.
 ## 9. Original Response Preservation
 
 Original model responses are primary evaluation evidence.
@@ -163,32 +175,42 @@ A genuine platform failure must be distinguished from a model's failure to follo
 
 ## 11. Instruction Compliance Assessment
 
-Each test case will have a predefined instruction-compliance matrix.
+Each test case has a predefined instruction-compliance matrix.
 
-The matrix will identify:
+The matrix identifies:
 
 - Individual instructions and constraints.
-- Mandatory and optional requirements.
 - Expected output characteristics.
 - Dependencies between requirements.
 - Objective verification methods.
-- Evidence required to establish compliance.
+- Evidence needed to establish compliance.
 
-Each requirement will be assessed using the evidence in the original response.
+Assess each requirement using the original, unedited model response.
 
-Diagnostic outcomes will use the following classifications:
+Use these four classifications consistently with the completed
+Project 06 compliance matrices:
 
-| Classification | Meaning                                                                                                            |
-| -------------- | ------------------------------------------------------------------------------------------------------------------ |
-| Pass           | Requirement satisfied.                                                                                             |
-| Partial        | Requirement substantially addressed but not fully satisfied.                                                       |
-| Fail           | Requirement not satisfied.                                                                                         |
-| Not applicable | Requirement does not apply to the specific response, where the test design explicitly permits this classification. |
+| Classification | Meaning |
+|---|---|
+| Compliant | The requirement is satisfied. |
+| Partially compliant | The requirement is addressed but not fully satisfied. |
+| Non-compliant | The requirement is not satisfied. |
+| Not assessable | Available evidence is insufficient to make a reliable judgement. |
+
+`Not assessable` must not be used to mean that a requirement is
+irrelevant. It indicates that a reliable assessment cannot be made
+from the available evidence.
+
+Do not assess responses that have not been collected. A genuine
+platform error or incomplete response must be documented and
+distinguished from a model instruction-following failure.
+
+Record concise evidence or observations for every classification.
+Where useful, quote the relevant portion of the original response.
 
 A diagnostic classification is not a separate weighted score.
-
-The shared seven-criterion evaluation rubric remains the sole scoring framework.
-
+The shared seven-criterion evaluation rubric remains the sole
+scoring framework.
 ## 12. Handling Ambiguity and Instruction Conflicts
 
 Evaluators must distinguish between:
@@ -260,6 +282,7 @@ Completion of response collection does not, by itself, mean that model evaluatio
 
 ## 16. Protocol Version History
 
-| Version | Description                              |
-| ------- | ---------------------------------------- |
-| 1.0     | Initial testing protocol for Project 06. |
+| Version | Description | Date |
+|---|---|---|
+| 1.0 | Initial testing protocol for Project 06. | 24 December 2026 |
+| 1.1 | Standardised response filenames, metadata requirements and compliance classifications to align with the completed matrices. | 24 December 2026 |
