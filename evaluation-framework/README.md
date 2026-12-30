@@ -71,7 +71,7 @@ It captures:
 - Critical failures, strengths, and weaknesses.
 - Recommendations and limitations.
 
-Completed reports should be stored in the repository's `reports/` directory.
+Completed reports should be stored in the relevant project's `evaluation-reports/` directory.
 
 ## 3. Evaluation Workflow
 
@@ -196,9 +196,7 @@ The weights and score classifications are the framework's proposed methodology a
 
 ## 6. Reporting and File Organisation
 
-Completed evaluation reports should be stored in:
-
-`../reports/`
+Completed evaluation reports should be stored in the relevant project's `evaluation-reports/` directory.
 
 Use descriptive filenames that identify the evaluation project and subject.
 
